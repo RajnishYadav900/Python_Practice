@@ -1,0 +1,11 @@
+# a=(1,45,342,3421,False,"rajnish")
+# print(a)
+# print(type(a))
+# no=a.count(342)
+# print(no)
+# i=a.index(False)
+# print(i)
+
+a=(7,0,8,0,0,9)
+n=a.count(0)
+print(n)
